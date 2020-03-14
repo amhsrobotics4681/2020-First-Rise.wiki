@@ -1,12 +1,12 @@
 ```
-                   /
-------------------/  -----
-|                         |- normally true
+       /¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯
+------/  -----------------
+|                         |-- normally true
 |                         |
-|                         |- normally false
+|                         |-- normally false
 |                         |
 ---------------------------
-          (COM)  |- ground
+          (COM)  |-- ground
 ```
 `DigitalInput d = new DigitalInput(int DIO_Port);`
 
